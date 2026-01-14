@@ -1,0 +1,7 @@
+export declare enum ErrorCode {
+    NETWORK_ERROR = "NETWORK_ERROR",
+    API_ERROR = "API_ERROR",
+    INVALID_CONFIG = "INVALID_CONFIG",
+    DOM_ERROR = "DOM_ERROR",
+    UNKNOWN = "UNKNOWN"
+}
